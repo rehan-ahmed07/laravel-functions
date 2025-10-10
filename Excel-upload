@@ -1,5 +1,7 @@
 composer require maatwebsite/excel
 ----------------------------------
+php artisan make:import ProductsImport --model=Product
+-------------------------------------------------------
 <?php
 
 namespace App\Imports;
